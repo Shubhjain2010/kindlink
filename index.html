@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KindLink — Give what you can. Find what you need.</title>
+  <meta name="description" content="KindLink connects generous individuals who want to donate unused, useful physical goods with verified NGOs, orphanages, old age homes, and community shelters." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="KindLink Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="18" r="9.5" stroke="#155C46" stroke-width="2.2"/>
+            <circle cx="22" cy="18" r="9.5" stroke="#C99E3A" stroke-width="2.2"/>
+            <path d="M18 22.8C18 22.8 14.3 20.1 14.3 17.5C14.3 16.1 15.4 15.1 16.7 15.4C17.3 15.5 17.8 16 18 16.5C18.2 16 18.7 15.5 19.3 15.4C20.6 15.1 21.7 16.1 21.7 17.5C21.7 20.1 18 22.8 18 22.8Z" fill="#155C46"/>
+          </svg>
+        </span>
+        <span class="brand-text">KindLink</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#browse" data-nav="browse">Browse Donations</a>
+        <a href="#how-it-works" data-nav="how-it-works">How It Works</a>
+        <a href="#organizations" data-nav="organizations">Organizations</a>
+        <a href="#trust-safety" data-nav="trust-safety">Trust &amp; Safety</a>
+      </nav>
+
+      <div class="nav-actions" id="nav-actions">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#browse" data-nav="browse">Browse Donations</a>
+      <a href="#needs" data-nav="needs">Organization Needs</a>
+      <a href="#how-it-works" data-nav="how-it-works">How It Works</a>
+      <a href="#organizations" data-nav="organizations">Organizations</a>
+      <a href="#trust-safety" data-nav="trust-safety">Trust &amp; Safety</a>
+      <div class="mobile-drawer-actions" id="mobile-drawer-actions"></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" tabindex="-1"></main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand footer-brand" data-nav="home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="14" cy="18" r="9.5" stroke="#F7F6F0" stroke-width="2.2"/>
+                <circle cx="22" cy="18" r="9.5" stroke="#D4B56A" stroke-width="2.2"/>
+                <path d="M18 22.8C18 22.8 14.3 20.1 14.3 17.5C14.3 16.1 15.4 15.1 16.7 15.4C17.3 15.5 17.8 16 18 16.5C18.2 16 18.7 15.5 19.3 15.4C20.6 15.1 21.7 16.1 21.7 17.5C21.7 20.1 18 22.8 18 22.8Z" fill="#D4B56A"/>
+              </svg>
+            </span>
+            <span class="brand-text">KindLink</span>
+          </a>
+          <p class="footer-tagline">Give what you can. Find what you need.</p>
+          <p class="footer-desc">
+            A community sharing platform connecting physical goods directly with verified NGOs, orphanages, senior homes, and shelters — with zero money transfers.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#about" data-modal="about">About KindLink</a></li>
+            <li><a href="#browse" data-nav="browse">Browse Donations</a></li>
+            <li><a href="#needs" data-nav="needs">Organization Needs</a></li>
+            <li><a href="#how-it-works" data-nav="how-it-works">How It Works</a></li>
+            <li><a href="#organizations" data-nav="organizations">Organizations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get Involved</h4>
+          <ul>
+            <li><a href="#auth-donor" data-signup-role="DONOR">Donate Items</a></li>
+            <li><a href="#auth-org" data-signup-role="ORGANIZATION">Register Organization</a></li>
+            <li><a href="#trust-safety" data-nav="trust-safety">Trust &amp; Safety</a></li>
+            <li><a href="#contact" data-modal="contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Policies &amp; Community</h4>
+          <ul>
+            <li><a href="#privacy" data-modal="privacy">Privacy Policy</a></li>
+            <li><a href="#terms" data-modal="terms">Terms of Use</a></li>
+          </ul>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#social-instagram" data-modal="social" title="KindLink Community Updates" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#social-linkedin" data-modal="social" title="KindLink LinkedIn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+                <path d="M8 11v5M8 8v.01M12 16v-5c0-1.5 2-2 3-1s1 2 1 6"/>
+              </svg>
+            </a>
+            <a href="#social-x" data-modal="social" title="KindLink X / Twitter" aria-label="X">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 4l16 16M20 4L4 20"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 KindLink Community Sharing Initiative. Physical goods only — never financial donations.</span>
+        <span>Built with dignity &amp; transparency.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Container -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden role="dialog" aria-modal="true">
+    <div class="modal-panel" id="modal-panel">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+  <script src="/portals.js"></script>
+</body>
+</html>
