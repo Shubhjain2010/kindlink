@@ -1,0 +1,29 @@
+# Compiled Java class files — not needed in Git (Dockerfile recompiles them)
+out/
+
+# Runtime data — NOT uploaded to GitHub (created fresh on each server start)
+data/db.json
+data/secret.key
+data/uploads/images/
+data/uploads/docs/
+
+# Keep the data folder structure itself
+!data/
+!data/uploads/
+!data/uploads/.gitkeep
+
+# Temporary server log files created during local testing
+server.log
+server.err
+server_start.log
+server_start.err
+
+# Windows & macOS system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE folders
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,21 @@
+# Render deployment configuration for KindLink.
+# This file tells Render how to build and run your website.
+# See: https://render.com/docs/blueprint-spec
+
+services:
+  - type: web              # This is a web service (has a public URL)
+    name: kindlink         # The name shown in your Render dashboard
+    runtime: docker        # Build using the Dockerfile in this repo
+    plan: free             # Use Render's free tier
+
+    # Environment variables your app reads at runtime:
+    envVars:
+      - key: PORT
+        value: 8080        # Render will override this automatically, but set it here too
+
+      # KINDLINK_SECRET: a long random string used to sign login session cookies.
+      # You MUST set this in Render dashboard > Environment > Add Secret File.
+      # If you skip it, the server will generate one automatically, but it will
+      # change on every deploy, logging everyone out. Set it once and forget it.
+      - key: KINDLINK_SECRET
+        generateValue: true  # Render auto-generates a secure random value for you
